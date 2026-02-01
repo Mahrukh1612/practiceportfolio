@@ -1,0 +1,881 @@
+body {
+    background-color: rgb(29 29 29);
+    color: rgb(240, 240, 240);
+    height: 100%;
+    overflow: hidden;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.sidebar {
+    transition: transform 0.3s ease;
+    top: 0;
+    z-index: 1;
+    background-color: rgb(46, 47, 47);
+    width: 215px;
+    height: 172vh;
+    position: absolute;
+}
+
+.sidebarGo {
+    transform: translateX(-250px);
+    position: absolute;
+}
+
+.sidebar li {
+    top: 28px;
+    position: relative;
+    list-style: none;
+    padding: 29px 19px;
+    margin-left: 48px;
+
+}
+
+.sidebar li a {
+    text-decoration: none;
+    color: rgb(255, 250, 250);
+    font-size: 24px;
+
+}
+
+.sidebar li a:hover {
+    background-color: rgb(70, 69, 69);
+    border: 2px solid rgb(92, 90, 90);
+    border-radius: 12px;
+    padding: 3px 5px;
+}
+
+.main {
+    width: 90vw;
+    position: absolute;
+}
+
+.hamburger {
+    position: absolute;
+    cursor: pointer;
+    top: 10px;
+    left: 2px;
+    z-index: 1000;
+}
+
+.ham {
+    position: absolute;
+    top: 13px;
+    margin-left: 11px;
+    filter: invert(82%);
+}
+
+.cross {
+    position: absolute;
+    top: 13px;
+    margin-left: 183px;
+    filter: invert(82%);
+}
+
+.container {
+    display: flex;
+    /* background-color: black; */
+}
+
+.infocontainer {
+    display: flex;
+    margin: -124px -25px auto;
+
+    height: 49vh;
+    width: 80vw;
+    display: flex;
+    justify-content: space-around;
+    /* /* height: 100vh; */
+    /* background-color: black;  */
+}
+
+.devinfo {
+    margin-top: 295px;
+    margin-left: 90px;
+}
+
+.hello {
+    font-size: 2rem;
+    padding-bottom: 4px;
+    font-weight: bold;
+}
+
+.name {
+    font-size: 3rem;
+    padding-bottom: 4px;
+    font-weight: bold;
+}
+
+.about {
+    font-size: 1.2rem;
+    padding-bottom: 4px;
+    font-weight: bold;
+}
+
+.moreabout {
+    font-size: 1.0rem;
+    margin-top: 7px;
+}
+
+.btn {
+    margin: 8px auto;
+    padding: 9px 14px;
+    cursor: pointer;
+    font-weight: 700;
+    border-radius: 2px;
+    font-size: 18px;
+    /* color: yellow; */
+    background-color: #ffff00;
+    border: 2px solid #ffff00;
+}
+
+.btn:hover {
+
+    border: 2px solid #0014ff;
+    cursor: pointer;
+    background-color: #9ebeff;
+}
+
+.blogContainer {
+    /* display: flex; */
+    height: 95%;
+    /* flex-direction: row; */
+    position: absolute;
+    top: -14px;
+    width: 100%;
+    padding: 12px;
+    margin: 23px;
+    /* flex-wrap: wrap; */
+}
+
+.blogItem {
+
+    margin: auto 18px;
+    padding: 0px;
+    margin: 23px;
+
+}
+
+.blogContainer h1 {
+    position: relative;
+
+    right: -199px;
+    white-space: nowrap;
+    margin: auto 4px;
+}
+
+.blogContainer h2 {
+    position: relative;
+    top: -12px;
+    right: -163px;
+    white-space: nowrap;
+    margin: 0px 18px;
+}
+
+.blogContainer h4 {
+    position: relative;
+    right: -163px;
+    white-space: nowrap;
+    margin: auto 18px;
+}
+
+.blogContainer p {
+    width: 956px;
+    word-break: break-word;
+    text-align: justify;
+    margin-left: 180px;
+    margin-top: 5px;
+    margin-bottom: 4px;
+}
+
+.btn-sm {
+    right: -180px;
+    cursor: pointer;
+    position: relative;
+    padding: 10px 12px;
+    white-space: nowrap;
+
+}
+
+/* contact */
+
+.contactform {
+      height: 100vh;
+    width: calc(100vh - 62px);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin: auto;
+    align-items: center;
+    left: 344px;
+
+}
+
+.contactform h1 {
+   text-align: center;
+    white-space: nowrap;
+    padding: 60px;
+    margin-right: 11vh;
+}
+
+.contactform div {
+    margin-top: 20px;
+    position: relative;
+    top: -69px;
+}
+
+.contactform div input {
+    margin: auto 8px;
+    padding: 9px 290px;
+    width: 142px;
+    height: 23px;
+    border: 2px solid antiquewhite;
+    border-radius: 4px;
+}
+
+.contactform form {
+       display: flex;
+    margin: auto;
+    flex-direction: column;
+    justify-content: center;
+    justify-items: center;
+
+}
+
+.contactform div textarea {
+    margin: auto 8px;
+    padding-left: 8px;
+    border: 2px solid antiquewhite;
+    border-radius: 4px;
+    width: 331px;
+    height: 182px;
+    font-weight: bold;
+}
+
+.contactform button {
+    margin: auto 10px;
+    padding: 10px;
+    width: 162px;
+    margin-bottom: 61px;
+    left: -1px;
+}
+
+/* aboutt */
+
+.aboutMe {
+    display: flex;
+    height: 100%;
+    width: 100%;
+    flex-direction: column;
+}
+
+.aboutMe h2 {
+    font-size: 34px;
+    left: 148px;
+    position: absolute;
+    top: 53px;
+}
+
+.aboutMe p {
+    left: 148px;
+    position: absolute;
+    top: 126px;
+    white-space: normal;
+}
+
+.aboutMe h3 {
+    left: 148px;
+    position: absolute;
+    top: 218px;
+    font-size: 34px;
+}
+
+.skillItem {
+    margin-left: 153px;
+    position: absolute;
+    margin-top: 284px;
+    display: flex;
+    align-items: center;
+}
+
+.skill {
+    width: 265px;
+    height: 6px;
+    background-color: red;
+    border: 2px solid black;
+
+}
+
+.hundred {
+    border: 2px solid red;
+    width: 210px;
+    margin: 12px 38px;
+    height: 3px;
+    background-color: red;
+}
+
+.t50 {
+    border: 2px solid rgb(3, 97, 7);
+    width: 175px;
+    margin: 42px 52px;
+    height: 3px;
+    background-color: rgb(3, 97, 7);
+}
+
+.t5 {
+    border: 2px solid rgb(3, 5, 120);
+    width: 150px;
+    margin: 72px 12px;
+    height: 3px;
+    background-color: rgb(3, 5, 120);
+    ;
+}
+
+/* #services */
+
+.services {
+    right: -44px;
+    position: absolute;
+    display: flex;
+    width: 100%;
+    margin: 0 37px 0 217px;
+    justify-content: center;
+    flex-direction: row;
+}
+
+.services div {
+    height: 350px;
+    width: 260px;
+    background-color: rgb(0, 0, 0);
+    margin: 30px;
+    position: relative;
+    bottom: -149px;
+    border-radius: 12px;
+    box-shadow: 6px 8px 6px 4px;
+}
+
+.services div:hover {
+    height: 400px;
+    width: 300px;
+    transition: all 1s ease-in-out 1s;
+    font-size: 45px;
+    background-color: #000000;
+    color: #ffffff;
+    box-shadow: 8px 8px 6px 4px #d8d83b;
+}
+
+.services h3 {
+    padding: 7px;
+    font-size: 22px;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    text-shadow: 1px 0px 1px rgb(247, 247, 247), 2px 3px 2px #1722d9;
+}
+
+
+.services p {
+    padding: 7px;
+    /* margin: 0px; */
+    font-size: 16px;
+}
+
+
+/* responsiveness */
+
+@media screen and (max-width:1200px) {
+    .sidebar {
+        background-color: rgb(89 89 89);
+        position: absolute;
+        top: -58px;
+        width: 371vh;
+        height: 189px;
+    }
+
+    .sidebar ul {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+    }
+
+    .sidebar li {
+        top: 71px;
+    }
+
+    .sidebar li a {
+        font-size: 39px;
+    }
+
+    .hello {
+        font-size: 96px;
+        white-space: nowrap;
+        position: absolute;
+        /* margin-bottom: 736px; */
+        bottom: 111px;
+        left: 349px;
+    }
+
+    .name {
+        font-size: 68px;
+        position: absolute;
+        white-space: nowrap;
+        /* margin-bottom: 736px; */
+        bottom: 53px;
+        left: 349px;
+    }
+
+    .ham {
+        display: none;
+    }
+
+    .about {
+        font-size: 51px;
+        position: absolute;
+        white-space: nowrap;
+        /* margin-bottom: 736px; */
+        white-space: nowrap;
+        bottom: -5px;
+        left: 349px;
+    }
+
+    .moreabout {
+        font-size: 40px;
+        white-space: nowrap;
+        position: absolute;
+        white-space: nowrap;
+        /* margin-bottom: 736px; */
+        bottom: -49px;
+        left: 353px;
+
+    }
+
+    .buttons {
+        margin: 8px auto;
+        white-space: nowrap;
+        position: absolute;
+        padding: 9px 14px;
+        font-weight: 700;
+        border-radius: 2px;
+        font-size: 80px;
+        left: 339px;
+        bottom: -180px;
+    }
+
+    .btn {
+        font-size: 53px;
+    }
+
+    .services div {
+        margin-right: 48px;
+        right: 10px;
+        flex-direction: column;
+        display: flex;
+        align-items: center;
+        flex-wrap: wrap;
+        align-content: center;
+        justify-content: center;
+    }
+
+    .services p {
+        padding: 7px;
+        margin: 3px;
+        width: 225px;
+        height: -17px;
+        font-size: 16px;
+    }
+
+    .blogContainer h1 {
+        top: 117px;
+
+    }
+
+    .blogContainer h2 {
+
+        top: 92px;
+    }
+
+    .blogContainer h4 {
+        top: 94px;
+    }
+
+    .blogContainer p {
+        top: 94px;
+        position: relative;
+
+
+    }
+
+    .btn-sm {
+        top: 93px;
+
+    }
+
+    .contactform h1 {
+        position: relative;
+        top: 76px;
+    }
+
+}
+
+@media screen and (max-width:1200px) and (min-width:845px) {
+        .sidebar ul {
+        display: flex
+;
+        flex-direction: row;
+               margin-left: 294px;
+        justify-content: left;
+    }
+    .aboutMe h2 {
+        font-size: 61px;
+        top: 233px;
+    }
+
+    .aboutMe p {
+        top: 333px;
+        font-size: 38px;
+        width: 281vh;
+    }
+
+    .aboutMe h3 {
+        margin-top: 362px;
+        font-weight: bold;
+        font-size: 61px;
+
+    }
+
+    .hundred {
+        margin: 28px 38px;
+
+    }
+
+    .t50 {
+        margin: 76px 52px;
+    }
+
+    .t5 {
+        margin: 132px 12px;
+    }
+
+    .skillItem {
+        margin-top: 665px;
+        font-size: 34px;
+    }
+
+    .services div {
+               margin-right: 44px;
+        right: -425px;
+        flex-direction: column;
+        display: flex
+;
+    }
+
+    .services p {
+        padding: 7px;
+        margin: 3px;
+        width: 225px;
+        height: -17px;
+        font-size: 16px;
+    }
+
+    .blogContainer h1 {
+        top: 117px;
+        font-size: 57px;
+
+    }
+
+    .blogContainer h2 {
+        font-size: 45px;
+        top: 92px;
+    }
+
+    .blogContainer h4 {
+        top: 94px;
+        font-size: 31px;
+
+    }
+
+    .blogContainer p {
+        top: 94px;
+        position: relative;
+        font-size: 21px;
+
+    }
+
+    .btn-sm {
+        top: 93px;
+        font-size: 22px;
+    }
+
+    /* .contactform h1 {
+              position: absolute;
+        top: -38px;
+        margin-top: 158px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .contactform form {
+        margin-left: -75px;
+        margin-top: 104px;
+    }
+
+    .contactform button {
+        margin: auto 10px;
+        top: -30px;
+        padding: 10px;
+        width: 162px;
+        left: -1px;
+    } */
+}
+
+@media screen and (max-width:846px) and (min-width:427px) {
+    .sidebar li a {
+        font-size: 60px;
+    }
+
+    .sidebar {
+
+        height: 207px;
+    }
+    .sidebar ul {
+        display: flex
+;
+        flex-direction: row;
+               margin-left: -70vh;
+
+        /* justify-content: left; */
+    }
+    .aboutMe h2 {
+        top: 233px;
+        font-size: 41px;
+    }
+
+    .aboutMe p {
+        top: 294px;
+        width: 1470px;
+        font-size: 41px;
+    }
+
+    .aboutMe h3 {
+        margin-top: 414px;
+        font-size: 54px;
+    }
+
+    .skillItem {
+        margin-top: 729px;
+        font-size: 38px;
+    }
+
+    .hundred {
+        margin: 23px 38px;
+    }
+
+    .t50 {
+        margin: 72px 52px;
+    }
+
+    .t5 {
+        margin: 115px 12px;
+    }
+
+    .services div {
+                right: -478px;
+        top: 304px;
+    }
+
+    .blogContainer h1 {
+        top: 173px;
+        font-size: 57px;
+
+    }
+
+    .blogContainer h2 {
+        font-size: 45px;
+               top: 142px;
+    }
+
+    .blogContainer h4 {
+                      top: 144px;
+        font-size: 31px;
+
+    }
+
+    .blogContainer p {
+                       top: 147px;
+        position: relative;
+        font-size: 21px;
+
+    }
+
+    .btn-sm {
+               top: 160px;
+        font-size: 22px;
+    }
+
+    .contactform h1 {
+        position: relative;
+        top: 76px;
+        font-size: 42px;
+                left: 112px;
+
+    }
+
+    .contactform form {
+        margin-left: 56px;
+        font-size: 28px;
+        font-weight: bold;
+        margin-top: 104px;
+    }
+
+    .contactform button {
+        margin: auto 10px;
+        position: relative;
+
+        top: -30px;
+        padding: 10px;
+        width: 162px;
+        left: -1px;
+    }
+
+
+}
+
+@media screen and (max-width:428px) {
+    .sidebar ul {
+        display: flex;
+        flex-direction: row;
+        /* justify-content: space-around; */
+                        margin-left: -791px;
+    }
+    .hello {
+        left: 285px;
+    }
+    .name {
+        left: 285px;
+    }
+    .about{
+        left: 285px;
+    }
+    .moreabout {
+        left: 285px;
+    }
+        .buttons {
+        left: 279px;
+        
+    }
+    .aboutMe h2 {
+        top: 233px;
+        white-space: nowrap;
+        font-size: 51px;
+    }
+
+    .aboutMe p {
+        top: 299px;
+        width: 1188px;
+        font-size: 40px;
+    }
+
+    .aboutMe h3 {
+        margin-top: 443px;
+        white-space: nowrap;
+        font-size: 51px;
+    }
+
+    .skillItem {
+        margin-top: 758px;
+        font-size: 47px;
+    }
+
+    .hundred {
+        margin: 23px 38px;
+    }
+
+    .t50 {
+        margin: 77px 52px;
+    }
+
+    .t5 {
+        margin: 123px 12px;
+    }
+
+    .services div {
+        height: 417px;
+                top: 244px;
+                right: -409px;
+    }
+
+    .services p {
+        width: 252px;
+        font-size: 19px;
+    }
+
+    .blogContainer h1 {
+                top: 155px;
+        font-size: 57px;
+        right: -122px;
+    }
+
+    .blogContainer h2 {
+      font-size: 45px;
+        top: 137px;
+        right: -84px;
+    }
+
+    .blogContainer h4 {
+                  top: 155px;
+        font-size: 31px;
+        right: -85px;
+
+    }
+
+    .blogContainer p {
+                top: 157px;
+        right: 73px;
+        position: relative;
+        font-size: 21px;
+
+    }
+
+    .btn-sm {
+               top: 163px;
+        font-size: 22px;
+        right: -106px;
+    }
+
+    .contactform h1 {
+        position: relative;
+        top: 76px;
+        font-size: 54px;
+        left: 141px;
+
+        font-size: 56px;
+    }
+
+    .contactform form {
+        margin-left: 76px;
+        position: relative;
+        top: 84px;
+        font-weight: bold;
+                left: -89px;
+        font-size: 39px;
+    }
+
+    .contactform div input {
+        font-size: 22px;
+
+    }
+
+    .contactform button {
+        margin: auto 10px;
+        position: relative;
+
+        top: -30px;
+        padding: 10px;
+        width: 162px;
+        left: -1px;
+    }
+}
